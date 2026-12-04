@@ -12,6 +12,7 @@ public class exam {
 				while (input.charAt(i) != ']') {
 					st += input.charAt(i);
 					i++;
+					
 				}
 
 				for (int j = 0; j < count; j++) {
